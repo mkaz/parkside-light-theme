@@ -376,6 +376,26 @@
       "name": "Link",
       "scope": ["constant.other.reference.link", "string.other.link"],
       "settings": { "foreground": "#032f62" }
+    },
+    {
+      "name": "HTML Tag",
+      "scope": ["entity.name.tag.html"],
+      "settings": { "foreground": "#22863a" }
+    },
+    {
+      "name": "HTML Attribute Name",
+      "scope": ["entity.other.attribute-name.html", "entity.other.attribute-name"],
+      "settings": { "foreground": "#6f42c1" }
+    },
+    {
+      "name": "HTML Attribute Value",
+      "scope": ["string.quoted.double.html", "string.quoted.single.html"],
+      "settings": { "foreground": "#032f62" }
+    },
+    {
+      "name": "HTML Punctuation Tag",
+      "scope": ["punctuation.definition.tag.html", "punctuation.definition.tag.begin.html", "punctuation.definition.tag.end.html"],
+      "settings": { "foreground": "#22863a" }
     }
   ]
 }
