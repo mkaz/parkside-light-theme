@@ -1,0 +1,7 @@
+.git/
+.gitignore
+.claude/
+node_modules/
+*.vsix
+CLAUDE.md
+package-lock.json
