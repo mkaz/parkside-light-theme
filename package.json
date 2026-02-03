@@ -46,7 +46,7 @@
         ]
     },
     "devDependencies": {
-        "@vscode/vsce": "^2.20.1"
+        "@vscode/vsce": "^3.7.1"
     },
     "scripts": {
         "package": "vsce package --baseContentUrl https://github.com/mkaz/parkside-light-theme"
