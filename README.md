@@ -2,6 +2,8 @@
 
 A bright, colorful VS Code theme with playful chrome and clean syntax highlighting.
 
+![Parkside Light Theme](images/screenshot.png)
+
 ## Features
 
 - Warm beige editor background
@@ -9,6 +11,19 @@ A bright, colorful VS Code theme with playful chrome and clean syntax highlighti
 - GitHub Light-based syntax highlighting for excellent readability
 
 ## Installation
+
+### From Marketplace
+
+1. Open VS Code
+2. Go to Extensions (Ctrl+Shift+X / Cmd+Shift+X)
+3. Search for "Parkside Light"
+4. Click Install
+
+Or install directly via command line:
+
+```shell
+code --install-extension marcuskaz.parkside-light-theme
+```
 
 ### From VSIX
 
